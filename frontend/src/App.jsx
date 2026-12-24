@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000/api";
+const API = "http://https://fsd3-mt2-k7fh.onrender.com/api";
 
 function App() {
   const [complaints, setComplaints] = useState([]);
